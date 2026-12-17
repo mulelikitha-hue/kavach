@@ -1,0 +1,18 @@
+{
+  "name": "Kavach — First-Hour Safety & Evidence",
+  "short_name": "Kavach",
+  "description": "One-tap evidence capture, SHA-256 hash chaining, smart triage, and calm first-hour guide for sextortion and online harassment.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0f766e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230f766e'/%3E%3Cpath d='M96 34l48 18v40c0 33-20.5 55.6-48 66-27.5-10.4-48-33-48-66V52l48-18z' fill='%23ffffff'/%3E%3Cpath d='M86 108l-16-16 8-8 8 8 24-24 8 8-32 32z' fill='%230f766e'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

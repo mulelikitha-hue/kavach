@@ -1,0 +1,7 @@
+{
+  "appId": "in.kavach.safety",
+  "appName": "Kavach",
+  "webDir": "public",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false, "backgroundColor": "#0b1220" }
+}
